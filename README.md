@@ -6,7 +6,7 @@
 
 **Final-year Informatics and Computing Engineering (L.EIC) student at FEUP** · Porto, Portugal
 
-Low-level networking in C, functional programming in Haskell, and full-stack web in Laravel + PostgreSQL. **Looking for an internship or junior role in backend, networking or security.**
+Low-level networking in C, functional programming in Haskell, and full-stack and desktop apps in Python and JavaScript. **Looking for an internship or junior role in backend, networking or security.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Santos-0A2416?style=for-the-badge&logo=linkedin&logoColor=2DFC6F)](https://www.linkedin.com/in/pedro-simas-santos-30a105280/)
 [![GitHub](https://img.shields.io/badge/GitHub-putridpunk-0A2416?style=for-the-badge&logo=github&logoColor=2DFC6F)](https://github.com/putridpunk)
@@ -56,13 +56,13 @@ This page collects my coursework. Some projects are public on GitHub; others are
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/projects/lbaw.svg" width="100%" alt="LBAW project cover">
+      <a href="https://github.com/putridpunk/JurisIndex"><img src="assets/projects/jurisindex.svg" width="100%" alt="JurisIndex project cover"></a>
       <br/><br/>
-      <strong>LBAW — Project management platform</strong><br/>
-      <em>Laravel 12 · PostgreSQL 16 · Blade · Docker</em><br/><br/>
-      Collaborative project-management web application: relational schema design, Eloquent models and server-rendered Blade interface.
+      <strong>JurisIndex — Private legal document library</strong><br/>
+      <em>JavaScript · Node.js · Express · Electron · OCR</em><br/><br/>
+      Windows desktop app to store, index and search legal documents (PDF, Word, e-mails, scans), including full-text search with the matching page, OCR, annotated excerpts, deadline calculation and PDF/Word export. Fully offline, with automatic backups, an installer and CI. README in Portuguese.
       <br/><br/>
-      <sub>🚧 In progress — hosted on FEUP GitLab, will be published here when finished.</sub>
+      <a href="https://github.com/putridpunk/JurisIndex">View project →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/putridpunk/Horizon-Events"><img src="assets/projects/horizon.svg" width="100%" alt="Horizon Events project cover"></a>
@@ -116,12 +116,10 @@ This page collects my coursework. Some projects are public on GitHub; others are
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly%20x86--64-6E4C13?style=flat-square)
 ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel%2012-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -131,6 +129,10 @@ This page collects my coursework. Some projects are public on GitHub; others are
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel%2012-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%2016-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)

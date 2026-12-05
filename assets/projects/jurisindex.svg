@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="JurisIndex project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B08"/>
+      <stop offset="1" stop-color="#0A2416"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#2DFC6F" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2DFC6F" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2DFC6F" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="800" height="450" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="800" height="450" fill="url(#bg)"/>
+    <rect width="800" height="450" fill="url(#grid)"/>
+    <circle cx="630" cy="225" r="230" fill="url(#glow)"/>
+
+    <text x="64" y="102" fill="#2DFC6F" font-family="monospace" font-size="16" letter-spacing="4">LEGAL DOCUMENT LIBRARY</text>
+    <text x="60" y="242" fill="#E8FFF0" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="700" letter-spacing="2">JURIS</text>
+    <text x="66" y="292" fill="#9DBFAA" font-family="monospace" font-size="19" letter-spacing="3">SEARCH / OCR / DEADLINES</text>
+
+    <g font-family="monospace" font-size="14">
+      <rect x="66" y="330" width="94" height="30" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="80" y="350" fill="#2DFC6F">NODE.JS</text>
+      <rect x="170" y="330" width="102" height="30" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="184" y="350" fill="#9DBFAA">ELECTRON</text>
+      <rect x="282" y="330" width="56" height="30" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="295" y="350" fill="#9DBFAA">OCR</text>
+      <rect x="348" y="330" width="94" height="30" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="362" y="350" fill="#9DBFAA">OFFLINE</text>
+    </g>
+
+    <g font-family="monospace" font-size="12">
+      <text x="66" y="392" fill="#2DFC6F" opacity="0.7">match found: page 12 of 200</text>
+      <text x="66" y="410" fill="#5E8B72">OCR: por / eng / fra / spa</text>
+    </g>
+
+    <rect x="520" y="62" width="220" height="326" rx="18" fill="#07120C" stroke="#2DFC6F" stroke-width="3"/>
+
+    <rect x="540" y="82" width="180" height="34" rx="8" fill="#0A2416" stroke="#1E5C38"/>
+    <circle cx="557" cy="98" r="6" fill="none" stroke="#2DFC6F" stroke-width="2"/>
+    <line x1="561.5" y1="102.5" x2="566" y2="107" stroke="#2DFC6F" stroke-width="2" stroke-linecap="round"/>
+    <text x="576" y="104" fill="#E8FFF0" font-family="monospace" font-size="13">damages</text>
+    <rect x="640" y="91" width="2" height="16" fill="#2DFC6F"/>
+
+    <g font-family="monospace" font-size="12">
+      <rect x="540" y="130" width="180" height="42" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="552" y="147" fill="#E8FFF0">Contract.pdf</text>
+      <text x="708" y="147" fill="#2DFC6F" text-anchor="end">p.12</text>
+      <rect x="552" y="155" width="104" height="7" rx="3" fill="#2DFC6F" opacity="0.45"/>
+      <rect x="660" y="155" width="48" height="7" rx="3" fill="#9DBFAA" opacity="0.2"/>
+
+      <rect x="540" y="180" width="180" height="42" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="552" y="197" fill="#E8FFF0">Opinion.docx</text>
+      <text x="708" y="197" fill="#2DFC6F" text-anchor="end">p.3</text>
+      <rect x="552" y="205" width="72" height="7" rx="3" fill="#2DFC6F" opacity="0.45"/>
+      <rect x="628" y="205" width="80" height="7" rx="3" fill="#9DBFAA" opacity="0.2"/>
+
+      <rect x="540" y="230" width="180" height="42" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+      <text x="552" y="247" fill="#E8FFF0">Email.msg</text>
+      <text x="708" y="247" fill="#2DFC6F" text-anchor="end">p.1</text>
+      <rect x="552" y="255" width="88" height="7" rx="3" fill="#2DFC6F" opacity="0.45"/>
+      <rect x="644" y="255" width="64" height="7" rx="3" fill="#9DBFAA" opacity="0.2"/>
+    </g>
+
+    <rect x="540" y="290" width="180" height="30" rx="6" fill="#0A2416" stroke="#2DFC6F"/>
+    <rect x="548" y="297" width="74" height="16" rx="4" fill="#2DFC6F"/>
+    <text x="556" y="309" fill="#07120C" font-family="monospace" font-size="11" font-weight="700">DEADLINE</text>
+    <text x="632" y="309" fill="#E8FFF0" font-family="monospace" font-size="12">in 5 days</text>
+
+    <rect x="540" y="346" width="180" height="22" rx="6" fill="#0A2416" stroke="#1E5C38"/>
+    <text x="630" y="362" fill="#2DFC6F" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="1">SEARCH  NOTES  DEADLINES</text>
+  </g>
+</svg>
